@@ -1,5 +1,149 @@
 [
     {
+        "date": "2027-12-07",
+        "venue": "codecentric AG",
+        "address": "Industriestraße 3, 70565 Stuttgart, Germany",
+        "links": [
+            {
+                "title": "Meetup",
+                "url": "https://www.meetup.com/hackergarten-stuttgart/events/317654907/"
+            }
+        ],
+        "achievements": []
+    },
+    {
+        "date": "2027-11-02",
+        "venue": "codecentric AG",
+        "address": "Industriestraße 3, 70565 Stuttgart, Germany",
+        "links": [
+            {
+                "title": "Meetup",
+                "url": "https://www.meetup.com/hackergarten-stuttgart/events/317654906/"
+            }
+        ],
+        "achievements": []
+    },
+    {
+        "date": "2027-10-05",
+        "venue": "codecentric AG",
+        "address": "Industriestraße 3, 70565 Stuttgart, Germany",
+        "links": [
+            {
+                "title": "Meetup",
+                "url": "https://www.meetup.com/hackergarten-stuttgart/events/317654903/"
+            }
+        ],
+        "achievements": []
+    },
+    {
+        "date": "2027-09-07",
+        "venue": "codecentric AG",
+        "address": "Industriestraße 3, 70565 Stuttgart, Germany",
+        "links": [
+            {
+                "title": "Meetup",
+                "url": "https://www.meetup.com/hackergarten-stuttgart/events/317654900/"
+            }
+        ],
+        "achievements": []
+    },
+    {
+        "date": "2027-08-03",
+        "venue": "codecentric AG",
+        "address": "Industriestraße 3, 70565 Stuttgart, Germany",
+        "links": [
+            {
+                "title": "Meetup",
+                "url": "https://www.meetup.com/hackergarten-stuttgart/events/317654898/"
+            }
+        ],
+        "achievements": []
+    },
+    {
+        "date": "2027-07-06",
+        "venue": "codecentric AG",
+        "address": "Industriestraße 3, 70565 Stuttgart, Germany",
+        "links": [
+            {
+                "title": "Meetup",
+                "url": "https://www.meetup.com/hackergarten-stuttgart/events/317654892/"
+            }
+        ],
+        "achievements": []
+    },
+    {
+        "date": "2027-06-01",
+        "venue": "codecentric AG",
+        "address": "Industriestraße 3, 70565 Stuttgart, Germany",
+        "links": [
+            {
+                "title": "Meetup",
+                "url": "https://www.meetup.com/hackergarten-stuttgart/events/317654890/"
+            }
+        ],
+        "achievements": []
+    },
+    {
+        "date": "2027-05-04",
+        "venue": "codecentric AG",
+        "address": "Industriestraße 3, 70565 Stuttgart, Germany",
+        "links": [
+            {
+                "title": "Meetup",
+                "url": "https://www.meetup.com/hackergarten-stuttgart/events/317654887/"
+            }
+        ],
+        "achievements": []
+    },
+    {
+        "date": "2027-04-06",
+        "venue": "codecentric AG",
+        "address": "Industriestraße 3, 70565 Stuttgart, Germany",
+        "links": [
+            {
+                "title": "Meetup",
+                "url": "https://www.meetup.com/hackergarten-stuttgart/events/317654884/"
+            }
+        ],
+        "achievements": []
+    },
+    {
+        "date": "2027-03-02",
+        "venue": "codecentric AG",
+        "address": "Industriestraße 3, 70565 Stuttgart, Germany",
+        "links": [
+            {
+                "title": "Meetup",
+                "url": "https://www.meetup.com/hackergarten-stuttgart/events/317654879/"
+            }
+        ],
+        "achievements": []
+    },
+    {
+        "date": "2027-02-02",
+        "venue": "codecentric AG",
+        "address": "Industriestraße 3, 70565 Stuttgart, Germany",
+        "links": [
+            {
+                "title": "Meetup",
+                "url": "https://www.meetup.com/hackergarten-stuttgart/events/317654877/"
+            }
+        ],
+        "achievements": []
+    },
+    {
+        "date": "2027-01-12",
+        "venue": "codecentric AG",
+        "address": "Industriestraße 3, 70565 Stuttgart, Germany",
+        "links": [
+            {
+                "title": "Meetup",
+                "url": "https://www.meetup.com/hackergarten-stuttgart/events/317654872/"
+            }
+        ],
+        "achievements": []
+    },
+    {
         "date": "2026-12-03",
         "venue": "CSS ICT Campus Zentralschweiz",
         "address": "Rösslimatte 52, 6005 Luzern",
@@ -58,7 +202,10 @@
             }
         ],
         "achievements": [
-            {"title":"PR to Tiberius Security Testing Framework for LLM Applications", "url":"https://github.com/tiberius-security/tiberius/pull/2"}
+            {
+                "title": "PR to Tiberius Security Testing Framework for LLM Applications",
+                "url": "https://github.com/tiberius-security/tiberius/pull/2"
+            }
         ]
     },
     {
@@ -130,8 +277,7 @@
                 "url": "https://www.meetup.com/hackergarten-dortmund/events/315972792/"
             }
         ],
-        "achievements": [
-        ]
+        "achievements": []
     },
     {
         "date": "2026-09-03",
@@ -305,7 +451,7 @@
             {
                 "title": "punit: Add STT dummy experiment",
                 "url": "https://github.com/mavai-org/mavai-stt-bench/pull/1"
-            }, 
+            },
             {
                 "title": "java-streams-skill: Review PR on discouraging multi-line lambdas",
                 "url": "https://github.com/martinfrancois/java-streams-skill/pull/37"
@@ -1174,7 +1320,7 @@
             }
         ],
         "achievements": [
-             {
+            {
                 "title": "Eeasy-E-EInvoice - Einfach zu nutzende Typescript Bib, die  XRechnung-XMLs erstellt",
                 "url": "https://www.npmjs.com/package/easy-e-invoice"
             },
